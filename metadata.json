@@ -1,0 +1,6 @@
+{
+  "name": "FITZONE",
+  "description": "A modern dark-themed gym and fitness platform for workout plans, nutrition tracking, body progress analytics, memberships, and gym administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
